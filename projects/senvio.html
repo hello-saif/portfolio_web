@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Senvio | Saifuddin</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/project-details.css">
+</head>
+
+<body>
+
+    <!-- ================= GLOBAL LIVE BACKGROUND ================= -->
+    <div class="global-bg-wrapper" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-glow hero-glow-3"></div>
+        <div class="hero-grid-pattern"></div>
+        <canvas id="bg-canvas"></canvas>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="project-navbar navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                Saifuddin<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#projectNav"
+                aria-controls="projectNav" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="projectNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#contact">Let's Talk</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= PROJECT HERO ================= -->
+    <section class="project-hero">
+        <div class="container">
+            <a href="../index.html#projects" class="back-link">
+                <i class="bi bi-arrow-left"></i>
+                Back to Projects
+            </a>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="project-label">Mobile Application</span>
+
+                    <h1>Senvio</h1>
+
+                    <p class="project-subtitle">
+                        A powerful SMS sender application that allows users to send SMS campaigns
+                        to multiple mobile numbers with just one click. Create and manage campaigns,
+                        schedule messages, scan QR codes to connect accounts, and track SMS delivery
+                        statuses from one place.
+                    </p>
+
+                    <div class="project-buttons">
+                        <a href="https://play.google.com/store/apps/details?id=com.senvio.app"
+                            class="btn btn-primary-custom" target="_blank" rel="noopener noreferrer">
+                            <i class="bi bi-google-play"></i>
+                            Google Play
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="project-cover">
+                        <div class="cover-icon">
+                            <i class="bi bi-chat-left-dots"></i>
+                        </div>
+                        <h3>Senvio</h3>
+                        <p>Bulk SMS • Campaigns • Delivery Tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECT OVERVIEW ================= -->
+    <section class="project-section">
+        <div class="container">
+            <div class="section-heading">
+                <span>01</span>
+                <h2>Project Overview</h2>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <p>
+                        Senvio is an SMS sender application designed to make sending messages
+                        to multiple mobile numbers simple and efficient. Users can create an SMS
+                        campaign and send messages to a selected recipient list with a single action.
+                    </p>
+
+                    <p>
+                        The app provides campaign management tools to create, schedule, monitor,
+                        and manage SMS campaigns. Users can also review SMS logs and check whether
+                        messages are sent, failed, or queued.
+                    </p>
+
+                    <p>
+                        QR code scanning helps users connect their account, while account settings
+                        provide access to profile information, subscription details, push notification
+                        preferences, and biometric lock settings.
+                    </p>
+
+                    <p>
+                        My responsibilities covered the complete app development process, including
+                        Flutter UI development, application functionality, API and Firebase integration,
+                        testing, and preparing and publishing the app on Google Play.
+                    </p>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="info-card">
+                        <div class="info-item">
+                            <span>Role</span>
+                            <strong>Flutter Developer</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Platform</span>
+                            <strong>Android</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Type</span>
+                            <strong>SMS & Campaign App</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Published On</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= KEY FEATURES ================= -->
+    <section class="dark-section">
+        <div class="container">
+            <div class="section-heading light">
+                <span>02</span>
+                <h2>Key Features</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-send"></i>
+                        <h3>Bulk SMS Sending</h3>
+                        <p>
+                            Send SMS messages to multiple mobile numbers through a single
+                            campaign workflow.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-qr-code-scan"></i>
+                        <h3>QR Code Scanner</h3>
+                        <p>
+                            Scan a QR code to connect an account quickly and simplify
+                            the account setup process.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-megaphone"></i>
+                        <h3>SMS Campaign Management</h3>
+                        <p>
+                            Create, schedule, monitor, and manage SMS campaigns from
+                            a dedicated campaign dashboard.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-clipboard-data"></i>
+                        <h3>SMS Logs & Tracking</h3>
+                        <p>
+                            Track message delivery statuses, including sent, failed,
+                            and queued messages.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-bell"></i>
+                        <h3>Push Notifications</h3>
+                        <p>
+                            Receive app notifications and stay informed about
+                            relevant account and campaign updates.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <i class="bi bi-shield-lock"></i>
+                        <h3>Account & Biometric Settings</h3>
+                        <p>
+                            Manage profile details, subscription preferences,
+                            notifications, and biometric lock settings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TECHNOLOGIES ================= -->
+    <section class="project-section">
+        <div class="container">
+            <div class="section-heading">
+                <span>03</span>
+                <h2>Technologies</h2>
+            </div>
+
+            <div class="tech-list">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>REST API</span>
+                <span>Firebase</span>
+                <span>QR Code Scanner</span>
+                <span>Push Notifications</span>
+                <span>Android</span>
+                <span>Git</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= APPLICATION SCREENS ================= -->
+    <section class="dark-section">
+        <div class="container">
+            <div class="section-heading light">
+                <span>04</span>
+                <h2>Application Screens</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="screenshot-card">
+                        <img src="../images/senvio1.png" alt="Senvio QR code scanner screen" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="screenshot-card">
+                        <img src="../images/senvio2.png" alt="Senvio SMS logs and delivery status screen"
+                            loading="lazy">
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="screenshot-card">
+                        <img src="../images/senvio3.png" alt="Senvio SMS campaign management screen" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="screenshot-card">
+                        <img src="../images/senvio4.png" alt="Senvio account and preferences screen" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CHALLENGES & SOLUTIONS ================= -->
+    <section class="project-section">
+        <div class="container">
+            <div class="section-heading">
+                <span>05</span>
+                <h2>Challenges & Solutions</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="challenge-card">
+                        <span>01</span>
+                        <h3>Multiple Recipient Handling</h3>
+                        <p>
+                            Building a smooth campaign flow for sending messages
+                            to multiple mobile numbers from one place.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="challenge-card">
+                        <span>02</span>
+                        <h3>Delivery Status Tracking</h3>
+                        <p>
+                            Presenting sent, failed, and queued SMS records clearly
+                            so users can monitor campaign activity.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="challenge-card">
+                        <span>03</span>
+                        <h3>Campaign Organization</h3>
+                        <p>
+                            Bringing campaign creation, scheduling, progress,
+                            and management into an easy-to-use mobile experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECT CTA ================= -->
+    <section class="project-cta">
+
+        <div class="container text-center">
+
+            <span>
+                Back to Portfolio
+            </span>
+
+
+            <h2>
+                Explore more of my work
+            </h2>
+
+
+            <a href="../index.html#projects" class="btn btn-light">
+
+                View All Projects
+
+                <i class="bi bi-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="project-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Saifuddin. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- Project Details JS -->
+
+    <script src="../js/project-details.js"></script>
+
+</body>
+
+</html>
